@@ -1,0 +1,7 @@
+pandas 
+openpyxl 
+langchain-text-splitters 
+sentence-transformers 
+chromadb 
+tiktoken
+ollama
